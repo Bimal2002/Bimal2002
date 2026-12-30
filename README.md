@@ -28,7 +28,7 @@ I'm a full-stack developer who builds SaaS platforms — booking, point-of-sale,
 - BS-MS in Mathematics and Computing, Department of Mathematics, IIT Kharagpur.
 - Full-stack developer focused on SaaS platforms, booking & payment systems, and AI integrations.
 - Comfortable translating operational requirements into working software — from availability and checkout to staff scheduling, customer communications, and reporting.
-- Open to SDE roles across full-stack engineering, backend development, DevOps,and AI/ML.
+- Open to SDE roles across full-stack engineering, backend development, DevOps, and AI/ML.
 
 ## Currently
 
