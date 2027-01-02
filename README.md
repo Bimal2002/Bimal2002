@@ -125,80 +125,18 @@ The Windows app connects yearly, monthly and weekly goals to a daily plan, with 
 
 ## Technical Skills
 
-**Languages**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,c,html,css&theme=dark" height="36" alt="Languages" /></a>
-
-
-**Frontend**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwind&theme=dark" height="36" alt="Frontend" /></a>
-
-<img src="https://img.shields.io/badge/RTK%20Query-764ABC?style=flat-square&logo=redux&logoColor=white" height="22" alt="RTK Query" />
-<img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" height="22" alt="React Hook Form" />
-<img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" height="22" alt="Zod" />
-
-**Backend**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark" height="36" alt="Backend" /></a>
-
-<img src="https://img.shields.io/badge/REST%20APIs-0A66C2?style=flat-square" height="22" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Webhooks-FF6C37?style=flat-square" height="22" alt="Webhooks" />
-<img src="https://img.shields.io/badge/Background%20Jobs-DC382D?style=flat-square&logo=redis&logoColor=white" height="22" alt="Background Jobs" />
-<img src="https://img.shields.io/badge/Microservices-009688?style=flat-square" height="22" alt="Microservices" />
-
-**Databases & ORM**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql&theme=dark" height="36" alt="Databases" /></a>
-
-<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" height="22" alt="Sequelize" />
-<img src="https://img.shields.io/badge/Migrations%20%26%20Data%20Modeling-316192?style=flat-square&logo=postgresql&logoColor=white" height="22" alt="Migrations" />
-
-**Cloud & DevOps**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions,terraform,linux,nginx&theme=dark" height="36" alt="DevOps" /></a>
-
-<img src="https://img.shields.io/badge/AWS%20S3%20%C2%B7%20SES%20%C2%B7%20SNS%20%C2%B7%20SQS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" height="22" alt="AWS S3/SES/SNS/SQS" />
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="22" alt="CI/CD" />
-
-**Payments & Integrations**
-
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" height="22" alt="Stripe" />
-<img src="https://img.shields.io/badge/Stripe%20Terminal-635BFF?style=flat-square&logo=stripe&logoColor=white" height="22" alt="Stripe Terminal" />
-<img src="https://img.shields.io/badge/Nuvei-FF6A00?style=flat-square" height="22" alt="Nuvei" />
-<img src="https://img.shields.io/badge/Payment%20Routing%20%26%20Refunds-0A66C2?style=flat-square" height="22" alt="Refunds & Routing" />
-<img src="https://img.shields.io/badge/Recurring%20Billing-009688?style=flat-square" height="22" alt="Recurring Billing" />
-
-**AI/ML & Data**
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" height="22" alt="OpenAI" />
-<img src="https://img.shields.io/badge/RAG%20%26%20Embeddings-009688?style=flat-square" height="22" alt="RAG" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" height="22" alt="LangChain" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="22" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="22" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" height="22" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="22" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="22" alt="Pandas" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" height="22" alt="OpenCV" />
-
-**Testing**
-
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" height="22" alt="Playwright" />
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" height="22" alt="Vitest" />
-<img src="https://img.shields.io/badge/React%20Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" height="22" alt="React Testing Library" />
-<img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" height="22" alt="Jest" />
-
-**Deep Learning Architectures**
-
-<img src="https://img.shields.io/badge/CNN%20(ResNet)-3776AB?style=flat-square" height="22" alt="CNN" />
-<img src="https://img.shields.io/badge/RNN-4285F4?style=flat-square" height="22" alt="RNN" />
-<img src="https://img.shields.io/badge/Transformers%20(ViT%2C%20Swin)-5C3EE8?style=flat-square" height="22" alt="Transformers" />
-<img src="https://img.shields.io/badge/Reinforcement%20Learning-FF6F00?style=flat-square" height="22" alt="Reinforcement Learning" />
-
-**Tools**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,jupyter&theme=dark" height="36" alt="Tools" /></a>
-
+<table>
+<tr><td width="150" valign="middle"><strong>Languages</strong></td><td valign="middle"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,c,html,css&theme=dark" height="36" alt="Languages" /></a></td></tr>
+<tr><td width="150" valign="middle"><strong>Frontend</strong></td><td valign="middle"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwind&theme=dark" height="36" alt="Frontend" /></a> <img src="https://img.shields.io/badge/RTK%20Query-764ABC?style=flat-square&logo=redux&logoColor=white" height="22" alt="RTK Query" /> <img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" height="22" alt="React Hook Form" /> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" height="22" alt="Zod" /></td></tr>
+<tr><td width="150" valign="middle"><strong>Backend</strong></td><td valign="middle"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark" height="36" alt="Backend" /></a> <img src="https://img.shields.io/badge/REST%20APIs-0A66C2?style=flat-square" height="22" alt="REST APIs" /> <img src="https://img.shields.io/badge/Webhooks-FF6C37?style=flat-square" height="22" alt="Webhooks" /> <img src="https://img.shields.io/badge/Background%20Jobs-DC382D?style=flat-square&logo=redis&logoColor=white" height="22" alt="Background Jobs" /> <img src="https://img.shields.io/badge/Microservices-009688?style=flat-square" height="22" alt="Microservices" /></td></tr>
+<tr><td width="150" valign="middle"><strong>Databases & ORM</strong></td><td valign="middle"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql&theme=dark" height="36" alt="Databases" /></a> <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" height="22" alt="Sequelize" /> <img src="https://img.shields.io/badge/Migrations%20%26%20Data%20Modeling-316192?style=flat-square&logo=postgresql&logoColor=white" height="22" alt="Migrations" /></td></tr>
+<tr><td width="150" valign="middle"><strong>Cloud & DevOps</strong></td><td valign="middle"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions,terraform,linux,nginx&theme=dark" height="36" alt="DevOps" /></a> <img src="https://img.shields.io/badge/AWS%20S3%20%C2%B7%20SES%20%C2%B7%20SNS%20%C2%B7%20SQS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" height="22" alt="AWS S3/SES/SNS/SQS" /> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="22" alt="CI/CD" /></td></tr>
+<tr><td width="150" valign="middle"><strong>Payments & Integrations</strong></td><td valign="middle"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" height="22" alt="Stripe" /> <img src="https://img.shields.io/badge/Stripe%20Terminal-635BFF?style=flat-square&logo=stripe&logoColor=white" height="22" alt="Stripe Terminal" /> <img src="https://img.shields.io/badge/Nuvei-FF6A00?style=flat-square" height="22" alt="Nuvei" /> <img src="https://img.shields.io/badge/Payment%20Routing%20%26%20Refunds-0A66C2?style=flat-square" height="22" alt="Refunds & Routing" /> <img src="https://img.shields.io/badge/Recurring%20Billing-009688?style=flat-square" height="22" alt="Recurring Billing" /></td></tr>
+<tr><td width="150" valign="middle"><strong>AI/ML & Data</strong></td><td valign="middle"><img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" height="22" alt="OpenAI" /> <img src="https://img.shields.io/badge/RAG%20%26%20Embeddings-009688?style=flat-square" height="22" alt="RAG" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" height="22" alt="LangChain" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="22" alt="Hugging Face" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="22" alt="PyTorch" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" height="22" alt="TensorFlow" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="22" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="22" alt="Pandas" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" height="22" alt="OpenCV" /></td></tr>
+<tr><td width="150" valign="middle"><strong>Testing</strong></td><td valign="middle"><img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" height="22" alt="Playwright" /> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" height="22" alt="Vitest" /> <img src="https://img.shields.io/badge/React%20Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" height="22" alt="React Testing Library" /> <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" height="22" alt="Jest" /></td></tr>
+<tr><td width="150" valign="middle"><strong>Deep Learning Architectures</strong></td><td valign="middle"><img src="https://img.shields.io/badge/CNN%20(ResNet)-3776AB?style=flat-square" height="22" alt="CNN" /> <img src="https://img.shields.io/badge/RNN-4285F4?style=flat-square" height="22" alt="RNN" /> <img src="https://img.shields.io/badge/Transformers%20(ViT%2C%20Swin)-5C3EE8?style=flat-square" height="22" alt="Transformers" /> <img src="https://img.shields.io/badge/Reinforcement%20Learning-FF6F00?style=flat-square" height="22" alt="Reinforcement Learning" /></td></tr>
+<tr><td width="150" valign="middle"><strong>Tools</strong></td><td valign="middle"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" height="36" alt="Tools" /></a> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" height="22" alt="Jupyter" /></td></tr>
+</table>
 
 ## GitHub Stats
 
